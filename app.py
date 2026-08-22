@@ -188,7 +188,7 @@ def analyze_data():
         prompt = PROMPT_ANALISIS.format(data_summary=data_summary)
 
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="qwen/qwen3.6-27b",
             messages=[
                 {"role": "system", "content": "Eres un analista de datos experto. Respondes ÚNICAMENTE con JSON válido."},
                 {"role": "user", "content": prompt},
